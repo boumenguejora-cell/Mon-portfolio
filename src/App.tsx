@@ -116,6 +116,7 @@ export default function App() {
           icon={<FaCode />}
           title="Conception d'un site web avec une source de données"
           text="à partir d'un code fourni, j'ai modélisé la base de données MySQL avec les tables auteur, article et message. J'ai ajouté un système de connexion par identifiant et mot de passe pour réserver la publication aux auteurs, intégré des images et conçu la page équipe avec Tailwind CSS."
+           link="https://jora-nathanael.alwaysdata.net/project/sae203/"
           images={["/Projet1.png", "/Projet11.png", "/Projet111.png"]}
         />
         <ProjectCard
