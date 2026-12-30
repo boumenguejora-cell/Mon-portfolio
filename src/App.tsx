@@ -78,7 +78,7 @@ export default function App() {
           <li><a href="#contact">Contact</a></li>
         </ul>
         <div className="navbar-end hidden lg:flex">
-          <a className="btn btn-outline btn-primary rounded-full">Télécharger mon CV</a>
+          <a href="/public\Mon cv 2027.pdf" target="_blank" rel="noreferrer" className="btn btn-outline btn-primary rounded-full">Télécharger mon CV</a>
         </div>
       </div>
 
